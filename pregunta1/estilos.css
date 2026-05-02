@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.html body {
+  font-family: "Arial", sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  height: 100vh;
+}
+
+header {
+    background-color: #00439c;
+    display: flex;
+    width: 100%;
+}
+
+header.inicioSesion.button {
+    background-color: lightskyblue;
+    color: white;
+    padding: 20px;
+    margin-left: 20px;
+}
+
+section{
+padding-top: 80px;
+margin-left: 40px;
+}
+
+section.Portada.h1{
+    font-size: 16px;
+}
+
+section.Portada.h2{
+    font-size: 64px;
+}
+
+section.Portada.h3{
+    font-size: 48px;
+}
+
+section.Portada.h4{
+    font-size: 20px;
+}
+
+section.Portada.button{
+background-color: white;
+color: black;
+padding: 20px;
+margin-left: 20px;
+}
